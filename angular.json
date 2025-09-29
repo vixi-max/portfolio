@@ -21,10 +21,19 @@
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
-              {
+               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },
+               {
+                "glob": "**/*",
+                "input": "src/assets",
+                "output": "/assets/"  
+              },
+  "src/favicon.ico",
+  "src/assets"
+
+   
             ],
             "styles": [
               "src/styles.scss"
@@ -80,10 +89,21 @@
             "tsConfig": "tsconfig.spec.json",
             "inlineStyleLanguage": "scss",
             "assets": [
-              {
+               {
                 "glob": "**/*",
                 "input": "public"
+              },
+               {
+                "glob": "**/*",
+                "input": "src/assets",
+                "output": "/assets/"  
+              },
+               {
+                "glob": "**/*",
+                "input": "public",
+                "output": "/assets/"  
               }
+              
             ],
             "styles": [
               "src/styles.scss"
@@ -92,5 +112,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "c127fc05-597f-4b26-8071-baca6879b7d6"
   }
 }
